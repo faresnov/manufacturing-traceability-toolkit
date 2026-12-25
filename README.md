@@ -42,3 +42,7 @@ Current source version: **v0.2.0**.
 - [Quality Engineering Toolkit](https://github.com/faresnov/quality-engineering-toolkit) — Pareto and corrective-action workflows
 
 [All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/manufacturing-traceability-toolkit/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+
+## Faresnov Engineering ecosystem
+
+Part of [Faresnov Engineering](https://faresnov.com/engineering), an independent collection of practical open-source analysis tools. Use [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) for test-attempt analytics and an imported unit's test history; this toolkit focuses on route/operation event integrity. Inputs remain separate. See the [software catalog](https://faresnov.com/engineering) for repositories, demos and tutorials.
