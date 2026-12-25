@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {analyze} from './analysis.mjs';
+const e=(id,station,status='PASS',serial='S1')=>({id,station,status,serial,timestamp:'2026-01-01T00:00:0'+id+'Z'});
+test('complete serial and duplicate ID',()=>{const r=analyze({route:['A','B'],events:[e('2','B'),e('1','A'),e('1','A')]});assert.equal(r.units[0].complete,true);assert.deepEqual(r.duplicateIds,['1']);});
+test('flags skip and last failure',()=>{const r=analyze({route:['A','B','C'],events:[e('1','A'),e('2','C','FAIL')]});assert.deepEqual(r.units[0].missing,['B']);assert.deepEqual(r.units[0].failed,['C']);assert.equal(r.units[0].complete,false);assert.equal(r.units[0].outOfOrder.length,1);});
