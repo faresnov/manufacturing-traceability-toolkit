@@ -1,5 +1,7 @@
 # Manufacturing Traceability Toolkit
 
+[![Automated release](https://github.com/faresnov/manufacturing-traceability-toolkit/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/manufacturing-traceability-toolkit/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/manufacturing-traceability-toolkit?include_prereleases)](https://github.com/faresnov/manufacturing-traceability-toolkit/releases)
+
 Reconstruct serial-number histories, detect duplicate event IDs, missing route stages, out-of-order events and failed operations from a generic event stream.
 
 An independently written, MIT-licensed portfolio project by [Fares Al-Shubeilat](https://faresnov.com). This repository contains only original code and synthetic examples; no employer or research participant records.
@@ -22,3 +24,12 @@ Supply a required ordered `route` and `events` with unique IDs, serials, station
 ## License
 
 MIT. Contributions and issue reports welcome.
+
+## Versioned release & technical guide
+
+- [Download source releases](https://github.com/faresnov/manufacturing-traceability-toolkit/releases)
+- [Engineering tutorial and input/output reference](docs/ENGINEERING_GUIDE.md)
+- [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md)
+
+Current source version: **v0.2.0**.
