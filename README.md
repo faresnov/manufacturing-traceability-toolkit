@@ -1,5 +1,7 @@
 # Manufacturing Traceability Toolkit
 
+**Trace manufacturing records and investigate missing, duplicate or conflicting operations.** Synthetic examples support repeatable validation.
+
 [![Automated release](https://github.com/faresnov/manufacturing-traceability-toolkit/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/manufacturing-traceability-toolkit/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/manufacturing-traceability-toolkit?include_prereleases)](https://github.com/faresnov/manufacturing-traceability-toolkit/releases)
 
 Reconstruct serial-number histories, detect duplicate event IDs, missing route stages, out-of-order events and failed operations from a generic event stream.
@@ -33,3 +35,10 @@ MIT. Contributions and issue reports welcome.
 - [Contributing](CONTRIBUTING.md)
 
 Current source version: **v0.2.0**.
+
+## Explore related projects
+
+- [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) — Factory-test yield and defect trends
+- [Quality Engineering Toolkit](https://github.com/faresnov/quality-engineering-toolkit) — Pareto and corrective-action workflows
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/manufacturing-traceability-toolkit/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
